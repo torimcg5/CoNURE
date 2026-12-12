@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?><rdf:RDF
+    xml:base="http://metadataregistry.org/uri/schema/cnre"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:foaf="http://xmlns.com/foaf/0.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:reg="http://metadataregistry.org/uri/profile/regap/"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+
+<!-- Element Set: Companion Non-human Upkeep Record Elements -->
+<rdf:Description rdf:about="http://metadataregistry.org/uri/schema/cnre">
+  <dc:title xml:lang="en">Companion Non-human Upkeep Record Elements</dc:title>
+  <skos:note  xml:lang="en">An element set that can be used to describe pets and their upkeep information.</skos:note>
+</rdf:Description>
+
+<!-- Classes -->
+
+<!-- Class: Caretaker -->
+<rdf:Description rdf:about="http://metadataregistry.org/uri/schema/cnre/Caretaker">
+  <rdfs:isDefinedBy rdf:resource="http://metadataregistry.org/uri/schema/cnre" />
+  <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1002" />
+  <rdfs:label xml:lang="en">Caretaker</rdfs:label>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+  <reg:name xml:lang="en">Caretaker</reg:name>
+  <reg:lexicalAlias rdf:resource="http://metadataregistry.org/uri/schema/cnre/Caretaker.en" />
+  <skos:definition xml:lang="en">A human caretaker of one or more companion animals.</skos:definition>
+</rdf:Description>
+
+<!-- Class: Pet -->
+<rdf:Description rdf:about="http://metadataregistry.org/uri/schema/cnre/Pet">
+  <rdfs:isDefinedBy rdf:resource="http://metadataregistry.org/uri/schema/cnre" />
+  <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1002" />
+  <rdfs:label xml:lang="en">Pet</rdfs:label>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+  <reg:name xml:lang="en">Pet</reg:name>
+  <reg:lexicalAlias rdf:resource="http://metadataregistry.org/uri/schema/cnre/Pet.en" />
+  <skos:definition xml:lang="en">A single unique companion animal, e.g., Sparky the dog.</skos:definition>
+</rdf:Description>
+
+<!-- Class: Pet Food -->
+<rdf:Description rdf:about="http://metadataregistry.org/uri/schema/cnre/PetFood">
+  <rdfs:isDefinedBy rdf:resource="http://metadataregistry.org/uri/schema/cnre" />
+  <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1002" />
+  <rdfs:label xml:lang="en">Pet Food</rdfs:label>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+  <reg:name xml:lang="en">PetFood</reg:name>
+  <reg:lexicalAlias rdf:resource="http://metadataregistry.org/uri/schema/cnre/PetFood.en" />
+  <skos:definition xml:lang="en">Food for a pet such as a dog, cat, hamster, or bird.</skos:definition>
+</rdf:Description>
+
+<!-- Class: Pet Item -->
+<rdf:Description rdf:about="http://metadataregistry.org/uri/schema/cnre/PetItem">
+  <rdfs:isDefinedBy rdf:resource="http://metadataregistry.org/uri/schema/cnre" />
+  <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1002" />
+  <rdfs:label xml:lang="en">Pet Item</rdfs:label>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+  <reg:name xml:lang="en">PetItem</reg:name>
+  <reg:lexicalAlias rdf:resource="http://metadataregistry.org/uri/schema/cnre/PetItem.en" />
+  <skos:definition xml:lang="en">A physical item, such as a toy or a crate, intended for use in caring for a pet.</skos:definition>
+</rdf:Description>
+
+<!-- Class: Pet Species -->
+<rdf:Description rdf:about="http://metadataregistry.org/uri/schema/cnre/PetSpecies">
+  <rdfs:isDefinedBy rdf:resource="http://metadataregistry.org/uri/schema/cnre" />
+  <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1002" />
+  <rdfs:label xml:lang="en">Pet Species</rdfs:label>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+  <reg:name xml:lang="en">PetSpecies</reg:name>
+  <reg:lexicalAlias rdf:resource="http://metadataregistry.org/uri/schema/cnre/PetSpecies.en" />
+  <skos:definition xml:lang="en">A group of pets commonly referred to with a single species-specific (or other taxon-rank specific) name (e.g., Green Cheek Conure, Chihuahua, Dwarf Hamster).</skos:definition>
+</rdf:Description>
+
+
+<!-- Properties -->
+
+<!-- Property: Cared For By -->
+<rdf:Description rdf:about="http://metadataregistry.org/uri/schema/cnre/caredForBy">
+  <rdfs:isDefinedBy rdf:resource="http://metadataregistry.org/uri/schema/cnre" />
+  <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1002" />
+  <rdfs:label xml:lang="en">Cared For By</rdfs:label>
+  <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property" />
+  <reg:name xml:lang="en">caredForBy</reg:name>
+  <reg:lexicalAlias rdf:resource="http://metadataregistry.org/uri/schema/cnre/CaredForBy.en" />
+  <skos:definition xml:lang="en">Indicates the relationship between a human caretaker and a companion animal.</skos:definition>
+  <rdfs:domain rdf:resource="http://metadataregistry.org/uri/schema/cnre/100001" />
+  <rdfs:range rdf:resource="http://metadataregistry.org/uri/schema/cnre/100003" />
+</rdf:Description>
+
+<!-- Property: Eats -->
+<rdf:Description rdf:about="http://metadataregistry.org/uri/schema/cnre/eats">
+  <rdfs:isDefinedBy rdf:resource="http://metadataregistry.org/uri/schema/cnre" />
+  <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1002" />
+  <rdfs:label xml:lang="en">Eats</rdfs:label>
+  <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property" />
+  <reg:name xml:lang="en">eats</reg:name>
+  <reg:lexicalAlias rdf:resource="http://metadataregistry.org/uri/schema/cnre/eats.en" />
+  <skos:definition xml:lang="en">Indicates a PetFood that a Pet or PetSpecies may eat.</skos:definition>
+  <rdfs:range rdf:resource="http://metadataregistry.org/uri/schema/cnre/100005" />
+</rdf:Description>
+
+<!-- Property: Is Species -->
+<rdf:Description rdf:about="http://metadataregistry.org/uri/schema/cnre/isSpecies">
+  <rdfs:isDefinedBy rdf:resource="http://metadataregistry.org/uri/schema/cnre" />
+  <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1002" />
+  <rdfs:label xml:lang="en">Is Species</rdfs:label>
+  <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property" />
+  <reg:name xml:lang="en">isSpecies</reg:name>
+  <reg:lexicalAlias rdf:resource="http://metadataregistry.org/uri/schema/cnre/IsSpecies.en" />
+  <skos:definition xml:lang="en">Indicates what species of pet the Pet entity belongs to.</skos:definition>
+  <rdfs:domain rdf:resource="http://metadataregistry.org/uri/schema/cnre/100001" />
+  <rdfs:range rdf:resource="http://metadataregistry.org/uri/schema/cnre/100002" />
+</rdf:Description>
+
+<!-- Property: Pet Relation Description -->
+<rdf:Description rdf:about="http://metadataregistry.org/uri/schema/cnre/petRelationDescription">
+  <rdfs:isDefinedBy rdf:resource="http://metadataregistry.org/uri/schema/cnre" />
+  <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1002" />
+  <rdfs:label xml:lang="en">Pet Relation Description</rdfs:label>
+  <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property" />
+  <reg:name xml:lang="en">petRelationDescription</reg:name>
+  <reg:lexicalAlias rdf:resource="http://metadataregistry.org/uri/schema/cnre/PetRelationDescription.en" />
+  <skos:definition xml:lang="en">A text description of how the member of a collection is related to a pet.</skos:definition>
+</rdf:Description>
+
+<!-- Property: Uses -->
+<rdf:Description rdf:about="http://metadataregistry.org/uri/schema/cnre/uses">
+  <rdfs:isDefinedBy rdf:resource="http://metadataregistry.org/uri/schema/cnre" />
+  <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1002" />
+  <rdfs:label xml:lang="en">Uses</rdfs:label>
+  <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property" />
+  <reg:name xml:lang="en">uses</reg:name>
+  <reg:lexicalAlias rdf:resource="http://metadataregistry.org/uri/schema/cnre/Uses.en" />
+  <skos:definition xml:lang="en">Indicates an item, such as a toy or a mobility aid, that is used by a Pet or a PetSpecies.</skos:definition>
+  <rdfs:range rdf:resource="http://metadataregistry.org/uri/schema/cnre/100004" />
+</rdf:Description>
+
+
+<!-- Status properties used in this document  -->
+    <skos:Concept rdf:about="http://metadataregistry.org/uri/RegStatus/1002">
+        <skos:prefLabel xml:lang="en">New-Proposed</skos:prefLabel>
+    </skos:Concept>
+</rdf:RDF>

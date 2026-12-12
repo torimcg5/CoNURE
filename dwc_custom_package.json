@@ -1,0 +1,85 @@
+{
+    "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcterms:isVersionOf": "@id",
+    "title": {
+      "@id": "rdfs:label",
+      "@language": "en"
+    },
+    "description": {
+      "@id": "rdfs:comment",
+      "@language": "en"
+    },
+    "notes": {
+      "@id": "dcterms:description",
+      "@language": "en"
+    },
+    "resources": "@included",
+    "schema": "@included",
+    "fields": "@included"
+  },
+  "profile": "http://rs.tdwg.org/dwc-dp/1.0-DEV/dwc-dp-profile.json",
+  "created": "2026-12-05T00:56:40.808Z",
+  "version": "http://rs.tdwg.org/dwc-dp/1.0-DEV",
+  "resources": [
+    {
+      "name": "identification",
+      "path": "identification.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "identifier": "http://rs.tdwg.org/dwc-dp/1.0-DEV/identification",
+        "dcterms:isPartOf": "http://www.tdwg.org/standards/450",
+        "url": "table-schemas/identification.json",
+        "name": "identification",
+        "title": "Identification",
+        "description": "A classification of a resource according to a classification scheme.",
+        "notes": "For biology, the assignment of a scientific name or taxon concept to a dwc:Organism.",
+        "examples": "`a subspecies determination of an organism`; `a nomenclatural act designating a specimen as a holotype`",
+        "namespace": "dwc",
+        "dcterms:isVersionOf": "http://rs.tdwg.org/dwc/terms/Identification",
+        "fields": [
+          {
+            "name": "identificationID",
+            "title": "Identification ID",
+            "description": "An identifier for a dwc:Identification.",
+            "notes": "The value in this field MUST be preserved in aggregation. Recommended best practice is to use a globally unique identifier.",
+            "examples": "`9992`",
+            "type": "string",
+            "format": "default",
+            "namespace": "dwc",
+            "dcterms:isVersionOf": "http://rs.tdwg.org/dwc/terms/identificationID"
+          },
+          {
+            "name": "scientificName",
+            "title": "Scientific Name",
+            "description": "A scientific name string, not including authorship, date or identification qualifiers.",
+            "notes": "When applied to an Organism or Occurrence, this term should be used to represent the scientific name that was applied to the associated Organism in accordance with the Taxon to which it was or is currently identified. Names should be compliant to the most recent nomenclatural code. For example, names of hybrids for algae, fungi and plants should follow the rules of the International Code of Nomenclature for algae, fungi, and plants (Shenzhen Code Articles H.1, H.2 and H.3). Thus, use the multiplication sign `×` (Unicode `U+00D7`, HTML `&times;`) to identify a hybrid, not `x` or `X`, if possible.",
+            "examples": "`Coleoptera` (order); `Vespertilionidae` (family); `Manis` (genus); `Ctenomys sociabilis` (genus + specificEpithet); `Ambystoma tigrinum diaboli` (genus + specificEpithet + infraspecificEpithet); `Quercus agrifolia var. oxyadenia` (genus + specificEpithet + taxonRank + infraspecificEpithet); `×Agropogon littoralis`; `Mentha ×smithiana`; `Agrostis stolonifera L. × Polypogon monspeliensis`",
+            "type": "string",
+            "format": "default",
+            "namespace": "dwc",
+            "dcterms:isVersionOf": "http://rs.tdwg.org/dwc/terms/scientificName",
+            "@type": "rdf:Property"
+          },
+          {
+            "name": "taxonRank",
+            "title": "Taxon Rank",
+            "description": "The taxonomic rank of the most specific name in the dwc:scientificName.",
+            "notes": "Recommended best practice is to use a controlled vocabulary. The taxon ranks of algae, fungi and plants are defined in the International Code of Nomenclature for algae, fungi, and plants (Shenzhen Code Articles H3.2, H4.4 and H.3.1).",
+            "examples": "`subspecies`; `varietas`; `forma`; `species`; `genus`; `nothogenus`; `nothospecies`; `nothosubspecies`",
+            "type": "string",
+            "format": "default",
+            "namespace": "dwc",
+            "dcterms:isVersionOf": "http://rs.tdwg.org/dwc/terms/taxonRank",
+            "@type": "rdf:Property"
+          }
+        ]
+      }
+    }
+  ]
+}
+
